@@ -8,4 +8,6 @@ Service Worker는 보안적인 이유로 HTTPS 에서만 실행이 된다. 네�
 
 Serivce Worker는 Promise 사용을 이상적으로 본다.
 
-## Regist
+## RegistrationSection(등록)
+Service Worker는 ServiceWorkerContainer.register() 메소드를 통해 등록하게 된다. 성공하면 Service Worker 가 클라이언트에 다운로드되어 전체원본 또는 사용자가 지정한 하위 모듈내에서 사용자가 액세스한 URL에 대한 설치 또는 활성화를 시도한다.
+## 다운로드, 설치 / 활성화
